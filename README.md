@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=5fe04b&height=180&section=header&text=Delepiv&fontSize=52&fontColor=0d1117&fontAlignY=38" />
 
-**Студент СПбПУ · пишу на Python, C++ и JS · боты, парсеры, веб**
-
 </div>
 
 ## 🛠 Стек
@@ -34,8 +32,6 @@
 ![Commits](https://img.shields.io/github/commit-activity/y/Delgone/EBAYParcer?style=for-the-badge&label=commits%20%2F%20year&labelColor=161b22&color=5fe04b)
 
 </div>
-
-## 🐍 Змейка
 
 <img src="https://raw.githubusercontent.com/Delgone/Delgone/output/snake.svg" width="100%" />
 
