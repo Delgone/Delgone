@@ -33,6 +33,6 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Delgone/Delgone/output/snake.svg?v=3" width="100%" />
+<img src="https://raw.githubusercontent.com/Delgone/Delgone/output/snake.svg?v=5" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=5fe04b&height=100&section=footer" width="100%" />
