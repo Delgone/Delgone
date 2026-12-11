@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=#5fe04b&height=180&section=header&text=Delepiv&fontSize=52&fontColor=ffffff&fontAlignY=38" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=5fe04b&height=180&section=header&text=Delepiv&fontSize=52&fontColor=0d1117&fontAlignY=38" />
 
 </div>
 
@@ -33,6 +33,6 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Delgone/Delgone/output/snake.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/Delgone/Delgone/output/snake.svg?v=2" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=5fe04b&height=100&section=footer" width="100%" />
