@@ -32,3 +32,7 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Delgone&layout=compact&hide_border=true&bg_color=1a1411&title_color=e8b563&text_color=f3e3c3" />
 
 </div>
+
+## 🐍 Змейка
+
+<img src="https://raw.githubusercontent.com/Delgone/Delgone/output/snake.svg" width="100%" />
